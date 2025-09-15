@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patrimônio - Med Fisio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Patrimônio - Med Fisio</h1>
+      <input type="text" id="search" placeholder="Buscar Item..." class="search-bar">
+      <select id="filter-location" class="filter">
+        <option value="">Selecione o local</option>
+        <!-- Aqui os locais podem ser dinâmicos -->
+      </select>
+    </header>
+
+    <section id="item-list">
+      <table>
+        <thead>
+          <tr>
+            <th>Nome</th>
+            <th>Marca</th>
+            <th>Nº de Série</th>
+            <th>Nº de Patrimônio</th>
+            <th>Local</th>
+            <th>Foto</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Itens adicionados dinamicamente aqui -->
+        </tbody>
+      </table>
+    </section>
+
+    <footer>
+      <button onclick="openModal('add')">Adicionar Item</button>
+    </footer>
+
+    <!-- Modal de Adição/Alteração -->
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <h2>Adicionar Item de Patrimônio</h2>
+        <form id="item-form">
+          <input type="text" id="item-name" placeholder="Nome do Item" required>
+          <input type="text" id="item-brand" placeholder="Marca" required>
+          <input type="text" id="item-serial" placeholder="Número de Série" required>
+          <input type="text" id="item-patrimony-number" placeholder="Número de Patrimônio" required>
+          <input type="text" id="item-location" placeholder="Local" required>
+          <input type="file" id="item-photo" accept="image/*">
+          <button type="submit">Salvar</button>
+          <button type="button" onclick="closeModal()">Fechar</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
